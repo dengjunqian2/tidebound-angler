@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound Angler — a fishing atlas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="scene" width="1280" height="720"></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="hud-left">
+      <span class="hud-chip" id="hud-coins" title="Coins">◉ 0</span>
+      <span class="hud-chip" id="hud-level" title="Level">Lv 1</span>
+      <span class="hud-xp"><span id="hud-xpfill"></span></span>
+      <span class="hud-chip" id="hud-album" title="Album">▦ 0/48</span>
+      <span class="hud-chip" id="hud-creel" title="Creel">Creel 0/6</span>
+    </div>
+    <div class="hud-mid">
+      <span class="hud-chip spot" id="hud-spot">Willow Pond · Lily Dock</span>
+      <span class="hud-chip" id="hud-clock">Dawn · Clear</span>
+      <span class="hud-chip hidden" id="hud-mode"></span>
+    </div>
+    <nav class="hud-nav">
+      <button data-act="waters">Waters</button>
+      <button data-act="album">Album</button>
+      <button data-act="shop">Shop</button>
+      <button data-act="quests">Quests</button>
+      <button data-act="log">Day Log</button>
+      <button data-act="help">Help</button>
+      <button data-act="sound" id="btn-sound">Sound On</button>
+      <button data-act="pause">Pause</button>
+    </nav>
+  </div>
+
+  <div id="fightbar" class="hidden">
+    <div id="fight-name">Northern Pike</div>
+    <div class="fight-row">
+      <span class="fight-label">Stamina</span>
+      <span class="bar stamina"><span id="fight-stamina"></span></span>
+      <span class="fight-label">Line</span>
+      <span id="fight-dist">18.0 m</span>
+    </div>
+  </div>
+
+  <div id="banner" class="hidden"></div>
+  <div id="toast" class="hidden"></div>
+
+  <div id="meter" class="hidden">
+    <div id="meter-label">TENSION</div>
+    <div id="meter-track">
+      <div id="meter-fill"></div>
+      <div id="meter-sweet"></div>
+      <div id="meter-red"></div>
+      <div id="meter-needle"></div>
+    </div>
+    <div id="meter-hint">Hold to reel · release to give line</div>
+  </div>
+
+  <div id="prompt" class="hidden"></div>
+  <div id="overlay"></div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/render.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
